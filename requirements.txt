@@ -1,0 +1,8 @@
+tensorflow-cpu>=2.16
+scikit-learn
+imbalanced-learn
+xgboost
+shap
+pandas
+numpy
+matplotlib
